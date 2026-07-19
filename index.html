@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christian Chega MK - Développeur Logiciel</title>
+    
+    <!-- LIAISON VERS LE FICHIER CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpg" href="favicon.jpg">
+    
+    <!-- LIAISON VERS GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- LIAISON VERS FONT AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ======================= BARRE DE NAVIGATION ======================= -->
+    <header>
+        <nav>
+            <a href="#accueil" class="logo">Christian Chega MK</a>
+            <ul>
+                <li><a href="#propos">À Propos</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ======================= SECTION ACCUEIL (HÉROS) ======================= -->
+        <section id="accueil">
+            <div class="accueil-contenu">
+                <h1>Christian Chega Mk</h1>
+                <p class="titre">Développeur Fullstack & Mobile (Flutter)</p>
+                <p class="description">
+                    Spécialiste dans la création de solutions web et mobiles performantes. 
+                    De la gestion immobilière aux plateformes de e-commerce mobile, je transforme vos idées en produits numériques concrets.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primaire">Contactez-moi</a>
+                    <a href="#projets" class="btn btn-secondaire">Voir mes projets</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= SECTION À PROPOS ======================= -->
+        <section id="propos">
+            <h2>À Propos de Moi</h2>
+            <div class="propos-contenu">
+                <div class="propos-image">
+                    <img src="img/votre-photo.jpg" alt="Photo de Christian Chega MK">
+                </div>
+                <div class="propos-texte">
+                    <h3>Ingénieur en Génie Logiciel</h3>
+                    <p>
+                        Passionné par le développement, j'ai acquis une expertise solide dans la création d'applications web avec <strong>PHP</strong> et <strong>JavaScript</strong>, ainsi que dans le développement mobile multiplateforme avec <strong>Flutter</strong>.
+                    </p>
+                    <p>
+                        Mon objectif est de concevoir des outils robustes qui répondent à des besoins réels, comme la facilitation des transactions immobilières ou le commerce de proximité en ligne.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= SECTION PROJETS ======================= -->
+        <section id="projets">
+            <h2>Mes Réalisations</h2>
+            <div class="projets-grille">
+                
+                <!-- PROJET 1 : E-COMMERCE IMMOBILIER -->
+                <div class="projet-carte">
+                    <img src="img/projet-immo.jpg" alt="Aperçu Site Immobilier">
+                    <div class="carte-contenu">
+                        <h3>ImmoVente - Site d'Immobilier</h3>
+                        <p>
+                            Plateforme complète de vente de terrains et de biens immobiliers. Développée en <strong>HTML5, CSS3, JavaScript et PHP</strong> pour la gestion dynamique des annonces.
+                        </p>
+                        <div class="projet-liens">
+                            <a href="https://github.com/Mkdevsofware" target="_blank">Voir le code <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJET 2 : LE BON RESEAU (FLUTTER) -->
+                <div class="projet-carte">
+                    <img src="img/projet-lebonreseau.jpg" alt="Aperçu App Le Bon Réseau">
+                    <div class="carte-contenu">
+                        <h3>Le Bon Réseau (Mobile)</h3>
+                        <p>
+                            Application mobile de marketplace développée avec <strong>Flutter</strong>. Elle permet l'achat et la vente de divers articles (téléphones, sacs, etc.) avec une interface fluide.
+                        </p>
+                        <div class="projet-liens">
+                            <a href="https://github.com/Mkdevsofware" target="_blank">Voir sur GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJET 3 : GESCO360 -->
+                <div class="projet-carte">
+                    <img src="img/projet-gesco.png" alt="Aperçu du projet Gesco360">
+                    <div class="carte-contenu">
+                        <h3>Gesco360 - Gestion Scolaire</h3>
+                        <p>
+                            Logiciel de bureau pour la gestion des établissements (élèves, notes, paie) réalisé avec <strong>Python (CustomTkinter)</strong> et MySQL.
+                        </p>
+                        <div class="projet-liens">
+                            <a href="https://github.com/Mkdevsofware" target="_blank">Voir sur GitHub <i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ======================= SECTION COMPÉTENCES ======================= -->
+        <section id="competences">
+            <h2>Mes Compétences Techniques</h2>
+            <div class="competences-contenu">
+                <div class="competence-categorie">
+                    <h3>Web & Backend</h3>
+                    <ul>
+                        <li><i class="fab fa-php"></i> PHP</li>
+                        <li><i class="fab fa-js"></i> JavaScript</li>
+                        <li><i class="fab fa-python"></i> Python</li>
+                        <li><i class="fas fa-database"></i> SQL (MySQL, PostgreSQL)</li>
+                    </ul>
+                </div>
+                <div class="competence-categorie">
+                    <h3>Mobile & UI</h3>
+                    <ul>
+                        <li><i class="fab fa-flutter"></i> Flutter & Dart</li>
+                        <li><i class="fab fa-html5"></i> HTML5 & CSS3</li>
+                        <li><i class="fas fa-desktop"></i> CustomTkinter (Desktop)</li>
+                    </ul>
+                </div>
+                <div class="competence-categorie">
+                    <h3>Outils</h3>
+                    <ul>
+                        <li><i class="fab fa-git-alt"></i> Git & GitHub</li>
+                        <li><i class="fab fa-docker"></i> Docker</li>
+                        <li><i class="fab fa-linux"></i> Linux</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================= SECTION CONTACT ======================= -->
+        <section id="contact">
+            <h2>Entrons en Contact</h2>
+            <p>
+                Un projet ou une opportunité ? Contactez-moi directement.
+            </p>
+            <div class="contact-info">
+                <p><strong><i class="fas fa-envelope"></i> Email :</strong> christianchega4@email.com</p>
+                <p><strong><i class="fas fa-phone"></i> Téléphone :</strong> +237 0695123804</p>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://github.com/Mkdevsofware" target="_blank" class="social-btn github"><i class="fab fa-github"></i> GitHub</a>
+                <a href="https://www.facebook.com/search/top?q=christian%20chega" target="_blank" class="social-btn facebook"><i class="fab fa-facebook"></i> Facebook</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======================= PIED DE PAGE ======================= -->
+    <footer>
+        <p>&copy; 2024 - Christian Chega MK. Tous droits réservés.</p>
+    </footer>
+
+</body>
+</html>
